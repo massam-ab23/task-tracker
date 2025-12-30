@@ -1,0 +1,17 @@
+### Create task
+POST http://localhost:8081/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Learn Spring Boot",
+  "description": "Build task tracker",
+  "priority": "MEDIUM",
+  "dueDate": "2026-01-10"
+}
+
+### List tasks
+GET http://localhost:8081/api/tasks
+
+### Filter by status
+GET http://localhost:8081/api/tasks?status=TODO
+
